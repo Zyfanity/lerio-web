@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "events": {
+    "project.download_clicked": {
+      "event_schema_version": 1,
+      "description": "A visitor clicked a Lerio download button and the download event was saved.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "platform": {
+            "enum": [
+              "windows",
+              "macos",
+              "silicon",
+              "intel"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "platform"
+        ],
+        "type": "object"
+      }
+    }
+  }
+}
