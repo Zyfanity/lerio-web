@@ -1,0 +1,1 @@
+var e=`/assets/supplied-album-xNCz9HoB.webp`;export{e as t};
